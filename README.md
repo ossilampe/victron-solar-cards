@@ -3,6 +3,8 @@
 Home Assistant dashboard cards that show a **Victron system in VRM style** – animated energy flow, today's energy, every MPPT, every MultiPlus phase and the system controls. Everything is drawn live as SVG, no images needed.
 *Deutsch weiter unten.*
 
+Developed by [ossilampe](https://github.com/ossilampe).
+
 <img src="images/preview.png" alt="Victron Solar Cards" width="640">
 
 | Card | Shows |
